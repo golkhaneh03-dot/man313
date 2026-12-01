@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1220">
+<title>زندگی من</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d2e;--panel2:#172438;--line:#26364d;--text:#edf4f7;--muted:#9aabc0;--green:#27c49a;--cyan:#45c8d8;--gold:#f2bd62;--red:#ef7777}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#142a39 0,transparent 34%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;font-size:14px;line-height:1.8}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.app{max-width:1180px;margin:auto;padding:18px 16px 90px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.brand{display:flex;align-items:center;gap:11px}.logo{width:43px;height:43px;border-radius:15px;background:linear-gradient(135deg,var(--green),var(--cyan));display:grid;place-items:center;color:#07221d;font-weight:bold;font-size:20px}.brand h1{font-size:19px;margin:0}.brand small{color:var(--muted)}.datebox{color:var(--muted);text-align:left;font-size:12px}.layout{display:grid;grid-template-columns:210px 1fr;gap:18px}.side{background:rgba(18,29,46,.85);border:1px solid var(--line);border-radius:18px;padding:12px;height:max-content;position:sticky;top:12px}.nav{display:flex;flex-direction:column;gap:5px}.nav button{background:transparent;color:var(--muted);text-align:right;padding:10px 12px;border-radius:11px}.nav button.active,.nav button:hover{background:#1d3344;color:var(--text)}.nav button.active{border-right:3px solid var(--green)}main{min-width:0}.page{display:none}.page.active{display:block}.hero{background:linear-gradient(115deg,#153b3b,#172c43 70%);border:1px solid #28545a;border-radius:20px;padding:20px;margin-bottom:16px}.hero h2{margin:0 0 4px;font-size:21px}.hero p{margin:0;color:#b9d4d2}.hero-row{display:flex;justify-content:space-between;align-items:center;gap:12px}.progress{height:8px;background:#26394a;border-radius:10px;overflow:hidden;margin-top:14px}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--cyan));border-radius:10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px}.stat strong{display:block;font-size:23px}.stat small,.muted{color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:center;margin:20px 0 10px;gap:10px}.section-head h3{margin:0;font-size:16px}.btn{background:var(--green);color:#06251e;border-radius:10px;padding:9px 14px;font-weight:bold}.btn.secondary{background:#24364a;color:var(--text);border:1px solid var(--line)}.btn.danger{background:#512d38;color:#ffdede}.btn.small{padding:5px 9px;font-size:12px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.task{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-bottom:1px solid #233247}.task:last-child{border:0}.check{width:20px;height:20px;accent-color:var(--green);margin-top:4px;flex-shrink:0}.task-body{flex:1;min-width:0}.task-title{font-weight:bold}.done .task-title{text-decoration:line-through;color:#8293a7}.meta{font-size:11px;color:var(--muted)}.tag{display:inline-block;background:#203b43;color:#8fe4cb;padding:2px 8px;border-radius:20px;font-size:11px;margin-left:4px}.empty{padding:20px;text-align:center;color:var(--muted)}.field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}.field label{font-size:12px;color:var(--muted)}input,textarea,select{width:100%;background:#0d1726;color:var(--text);border:1px solid #304158;border-radius:10px;padding:10px;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--green)}textarea{min-height:85px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:5}.modal.show{display:flex}.dialog{width:min(520px,100%);max-height:90vh;overflow:auto;background:#142033;border:1px solid var(--line);border-radius:18px;padding:18px}.dialog h3{margin:0 0 14px}.barline{display:flex;align-items:center;gap:10px;margin:10px 0}.barline span:first-child{width:90px;color:var(--muted);font-size:12px}.barline .progress{flex:1;margin:0}.bottom{display:none}.hint{font-size:12px;color:var(--muted)}.pill{background:#27384b;padding:5px 9px;border-radius:9px;color:#c4d5e5;font-size:12px}.split{display:flex;justify-content:space-between;align-items:center;gap:8px}.goal{padding:12px 0;border-bottom:1px solid var(--line)}.goal:last-child{border:0}.notice{border:1px solid #655331;background:#332b1b;color:#f3d69a;padding:11px;border-radius:12px;font-size:12px;margin-top:12px}
+@media(max-width:760px){.layout{display:block}.side{display:none}.app{padding:13px 12px 85px}.top{margin-bottom:12px}.stats{grid-template-columns:repeat(3,1fr);gap:7px}.stat{padding:10px}.stat strong{font-size:19px}.grid2{grid-template-columns:1fr}.bottom{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;left:0;right:0;background:#101b2b;border-top:1px solid var(--line);padding:7px 4px calc(7px + env(safe-area-inset-bottom));z-index:4}.bottom button{background:transparent;color:var(--muted);font-size:10px;padding:5px 1px}.bottom button.active{color:var(--green)}.bottom b{display:block;font-size:17px}.hero{padding:16px}.formgrid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">ز</div><div><h1>زندگی من</h1><small>هر روز، یک قدم به زندگی بهتر</small></div></div>
+ <div class="datebox"><div id="todayDate">...</div><div id="clock">--:--</div></div>
+</header>
+<div class="layout">
+<aside class="side"><div class="nav" id="sideNav">
+<button class="active" data-page="home">⌂　خانه</button><button data-page="plan">▦　برنامه‌ریزی</button><button data-page="tasks">✓　وظایف</button><button data-page="goals">◎　اهداف</button><button data-page="habits">✦　عادت‌ها و عبادت</button><button data-page="notes">▤　یادداشت‌ها</button><button data-page="reports">▥　گزارش‌ها</button><button data-page="settings">⚙　پشتیبان‌گیری</button></div></aside>
+<main>
+<section class="page active" id="page-home">
+ <div class="hero"><div class="hero-row"><div><h2 id="greeting">سلام، روزت بخیر 🌱</h2><p>قرار نیست همه‌چیز را یک‌باره انجام بدهی؛ فقط قدم بعدی را بردار.</p></div><span class="pill" id="dayLabel">امروز</span></div><div class="progress"><span id="dayProgress" style="width:0%"></span></div><div class="split hint" style="margin-top:6px"><span>پیشرفت کارهای امروز</span><b id="progressText">۰٪</b></div></div>
+ <div class="stats"><div class="stat"><strong id="statDone">۰</strong><small>انجام‌شده</small></div><div class="stat"><strong id="statLeft">۰</strong><small>باقی‌مانده</small></div><div class="stat"><strong id="statLate">۰</strong><small>عقب‌افتاده</small></div></div>
+ <div class="section-head"><h3>امروز چه کارهایی دارم؟</h3><button class="btn small" onclick="openTask()">＋ افزودن کار</button></div>
+ <div class="card" id="todayTasks"></div>
+ <div class="grid2"><div><div class="section-head"><h3>قرارهای فردای من</h3><button class="btn secondary small" onclick="go('plan')">برنامه‌ریزی</button></div><div class="card" id="tomorrowPreview"></div></div>
+ <div><div class="section-head"><h3>یادآوری مهم</h3></div><div class="card"><b>تعادل مهم‌تر از شلوغی است.</b><p class="muted">برای کار، تحصیل، عبادت و استراحت جا باز کن. اگر برنامه سنگین شد، آن را اصلاح کن؛ نه اینکه خودت را سرزنش کنی.</p><button class="btn secondary small" onclick="go('habits')">ثبت عادت روزانه</button></div></div></div>
+</section>
+<section class="page" id="page-plan">
+ <div class="section-head"><h2>برنامه‌ریزی من</h2><span class="pill" id="tomorrowDate"></span></div>
+ <div class="card"><h3 style="margin-top:0">مدیر برنامه فردا</h3><p class="muted">کارهای فردا را از امشب مشخص کن. کارهای ناتمام امروز را هم می‌توانی به فردا منتقل کنی.</p><div class="actions"><button class="btn" onclick="openTask(null, tomorrowISO())">＋ افزودن به برنامه فردا</button><button class="btn secondary" onclick="carryOver()">انتقال کارهای ناتمام امروز</button></div></div>
+ <div class="section-head"><h3>قرارهای فردای من</h3><span class="hint" id="tomorrowCount"></span></div><div class="card" id="tomorrowTasks"></div>
+ <div class="section-head"><h3>مرور کوتاه امشب</h3></div><div class="card"><div class="field"><label>مهم‌ترین اولویت فردا</label><input id="tomorrowFocus" placeholder="مثلاً ۹۰ دقیقه مطالعه ریاضی"></div><div class="field"><label>چه چیزی را باید سبک‌تر کنم؟</label><input id="tomorrowBalance" placeholder="مثلاً زمان شبکه‌های اجتماعی"></div><button class="btn" onclick="savePlan()">ذخیره برنامه فردا</button><p class="hint" id="planSaved"></p></div>
+</section>
+<section class="page" id="page-tasks">
+ <div class="section-head"><h2>وظایف</h2><button class="btn" onclick="openTask()">＋ کار جدید</button></div>
+ <div class="formgrid"><div class="field"><label>نمایش</label><select id="taskFilter" onchange="renderTasks()"><option value="all">همه کارها</option><option value="today">امروز</option><option value="tomorrow">فردا</option><option value="open">انجام‌نشده</option><option value="done">انجام‌شده</option><option value="late">عقب‌افتاده</option></select></div><div class="field"><label>جست‌وجو</label><input id="taskSearch" placeholder="عنوان کار..." oninput="renderTasks()"></div></div>
+ <div class="card" id="allTasks"></div>
+</section>
+<section class="page" id="page-goals">
+ <div class="section-head"><h2>اهداف من</h2><button class="btn" onclick="openGoal()">＋ هدف جدید</button></div>
+ <div class="card" id="goalsList"></div>
+</section>
+<section class="page" id="page-habits">
+ <div class="section-head"><h2>عادت‌ها و عبادت</h2><button class="btn" onclick="openHabit()">＋ مورد جدید</button></div>
+ <p class="muted">ثبت این بخش برای پیگیری آرام و بدون قضاوت است. انجام‌نشدن یک مورد به معنی شکست نیست.</p>
+ <div class="card" id="habitsList"></div>
+ <div class="section-head"><h3>شمارنده ذکر</h3></div><div class="card"><div class="split"><div><b id="dhikrName">استغفار</b><div class="hint">شمارنده روزانه</div></div><strong style="font-size:24px" id="dhikrCount">۰ / ۱۰۰</strong></div><div class="progress"><span id="dhikrBar" style="width:0%"></span></div><div class="actions"><button class="btn" onclick="addDhikr(1)">＋ یک ذکر</button><button class="btn secondary" onclick="addDhikr(10)">＋ ده ذکر</button><button class="btn secondary" onclick="resetDhikr()">شروع دوباره</button></div></div>
+</section>
+<section class="page" id="page-notes">
+ <div class="section-head"><h2>یادداشت‌ها و ایده‌ها</h2><button class="btn" onclick="openNote()">＋ یادداشت جدید</button></div><div class="card" id="notesList"></div>
+</section>
+<section class="page" id="page-reports">
+ <div class="section-head"><h2>گزارش صادقانه</h2><span class="pill">بدون قضاوت</span></div>
+ <div class="stats"><div class="stat"><strong id="repDone">۰</strong><small>کارهای انجام‌شده</small></div><div class="stat"><strong id="repTotal">۰</strong><small>کل کارها</small></div><div class="stat"><strong id="repGoals">۰</strong><small>اهداف فعال</small></div></div>
+ <div class="card"><h3 style="margin-top:0">پیشرفت حوزه‌های زندگی</h3><div id="categoryReport"></div></div>
+ <p class="hint">این گزارش بر اساس کارهایی است که خودت ثبت کرده‌ای؛ کیفیت، یادگیری و میزان انرژی را هم در ارزیابی شخصی‌ات در نظر بگیر.</p>
+</section>
+<section class="page" id="page-settings">
+ <div class="section-head"><h2>پشتیبان‌گیری و تنظیمات</h2></div>
+ <div class="card"><h3 style="margin-top:0">حفظ اطلاعات</h3><p class="muted">اطلاعات روی همین دستگاه و در حافظه مرورگر ذخیره می‌شود. برای جلوگیری از ازدست‌رفتن اطلاعات، هر چند وقت یک‌بار نسخه پشتیبان بگیر.</p><div class="actions"><button class="btn" onclick="backup()">دریافت نسخه پشتیبان JSON</button><button class="btn secondary" onclick="document.getElementById('restoreFile').click()">بازیابی نسخه پشتیبان</button><input type="file" id="restoreFile" accept=".json,application/json" hidden onchange="restore(event)"></div></div>
+ <div class="card" style="margin-top:12px"><h3 style="margin-top:0">اطلاعات برنامه</h3><p class="muted">نسخه تک‌فایلی و آفلاین «زندگی من». تحلیل دستیار به‌صورت محلی و ساده انجام می‌شود و هوش مصنوعی آنلاین نیست. اعلان‌های مرورگر ممکن است در همه حالت‌ها یا پس از بسته‌شدن کامل برنامه اجرا نشوند.</p><div class="actions"><button class="btn danger" onclick="clearAll()">پاک‌کردن همه اطلاعات</button></div></div>
+</section>
+</main></div>
+<nav class="bottom" id="bottomNav"><button class="active" data-page="home"><b>⌂</b>خانه</button><button data-page="plan"><b>▦</b>فردا</button><button data-page="tasks"><b>✓</b>وظایف</button><button data-page="habits"><b>✦</b>عبادت</button><button data-page="reports"><b>▥</b>گزارش</button></nav>
+</div>
+
+<div class="modal" id="taskModal"><div class="dialog"><h3 id="taskModalTitle">افزودن کار</h3><input type="hidden" id="editTaskId"><div class="field"><label>عنوان کار *</label><input id="tTitle" placeholder="مثلاً مطالعه مبانی آیرودینامیک"></div><div class="formgrid"><div class="field"><label>تاریخ</label><input id="tDate" type="date"></div><div class="field"><label>ساعت</label><input id="tTime" type="time"></div><div class="field"><label>حوزه</label><select id="tCategory"><option>شخصی</option><option>معنوی</option><option>تحصیلی</option><option>شغلی</option><option>رسانه</option><option>مهارت‌آموزی</option><option>مالی</option><option>سلامتی</option></select></div><div class="field"><label>اولویت</label><select id="tPriority"><option value="معمولی">معمولی</option><option value="مهم">مهم</option><option value="ضروری">ضروری</option></select></div></div><div class="field"><label>توضیحات</label><textarea id="tDesc" placeholder="جزئیات یا زیرکارها..."></textarea></div><div class="actions"><button class="btn" onclick="saveTask()">ذخیره کار</button><button class="btn secondary" onclick="closeModal('taskModal')">انصراف</button></div></div></div>
+<div class="modal" id="goalModal"><div class="dialog"><h3>هدف جدید</h3><input id="gTitle" placeholder="عنوان هدف"><div class="field"><label>توضیحات</label><textarea id="gDesc"></textarea></div><div class="formgrid"><div class="field"><label>تاریخ پایان</label><input id="gEnd" type="date"></div><div class="field"><label>پیشرفت (درصد)</label><input id="gProgress" type="number" min="0" max="100" value="0"></div></div><button class="btn" onclick="saveGoal()">ذخیره هدف</button> <button class="btn secondary" onclick="closeModal('goalModal')">انصراف</button></div></div>
+<div class="modal" id="habitModal"><div class="dialog"><h3>افزودن عادت یا برنامه معنوی</h3><div class="field"><label>عنوان</label><input id="hTitle" placeholder="مثلاً یک صفحه قرآن"></div><div class="field"><label>حوزه</label><select id="hType"><option>معنوی</option><option>سلامتی</option><option>یادگیری</option><option>شخصی</option></select></div><button class="btn" onclick="saveHabit()">ذخیره</button> <button class="btn secondary" onclick="closeModal('habitModal')">انصراف</button></div></div>
+<div class="modal" id="noteModal"><div class="dialog"><h3>یادداشت جدید</h3><div class="field"><label>عنوان</label><input id="nTitle"></div><div class="field"><label>متن یادداشت</label><textarea id="nBody"></textarea></div><button class="btn" onclick="saveNote()">ذخیره</button> <button class="btn secondary" onclick="closeModal('noteModal')">انصراف</button></div></div>
+<script>
+const KEY='zendegi-man-v1';
+const $=id=>document.getElementById(id);
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+const isoToday=()=>{let d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const tomorrowISO=()=>{let d=new Date();d.setDate(d.getDate()+1);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const fmtDate=s=>{if(!s)return '';let d=new Date(s+'T12:00:00');return new Intl.DateTimeFormat('fa-IR',{weekday:'long',day:'numeric',month:'long'}).format(d)};
+let data={tasks:[],goals:[],habits:[],notes:[],plan:{},dhikr:{date:isoToday(),count:0}};
+try{let saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved)data={...data,...saved}}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert('ذخیره‌سازی انجام نشد؛ فضای مرورگر را بررسی کن.')}}
+function go(page){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+page));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===page));renderAll();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function closeModal(id){$(id).classList.remove('show')}
+function openTask(task=null,date=null){$('editTaskId').value=task?.id||'';$('taskModalTitle').textContent=task?'ویرایش کار':'افزودن کار';$('tTitle').value=task?.title||'';$('tDate').value=task?.date||date||isoToday();$('tTime').value=task?.time||'';$('tCategory').value=task?.category||'شخصی';$('tPriority').value=task?.priority||'معمولی';$('tDesc').value=task?.desc||'';$('taskModal').classList.add('show')}
+function saveTask(){let title=$('tTitle').value.trim();if(!title){alert('عنوان کار را وارد کن.');return}let id=$('editTaskId').value;let old=data.tasks.find(x=>x.id===id);let item={id:id||String(Date.now()),title,date:$('tDate').value||isoToday(),time:$('tTime').value,category:$('tCategory').value,priority:$('tPriority').value,desc:$('tDesc').value.trim(),done:old?.done||false,created:old?.created||Date.now()};if(old)Object.assign(old,item);else data.tasks.push(item);persist();closeModal('taskModal');renderAll()}
+function toggleTask(id,checked){let t=data.tasks.find(x=>x.id===id);if(t){t.done=checked;t.doneAt=checked?isoToday():null;persist();renderAll()}}
+function deleteTask(id){if(confirm('این کار حذف شود؟')){data.tasks=data.tasks.filter(x=>x.id!==id);persist();renderAll()}}
+function taskHTML(t){return `<div class="task ${t.done?'done':''}"><input class="check" type="checkbox" ${t.done?'checked':''} aria-label="انجام شد" onchange="toggleTask('${t.id}',this.checked)"><div class="task-body"><div class="task-title">${esc(t.title)}</div><div class="meta">${fmtDate(t.date)} ${t.time?'· '+t.time:''} · ${esc(t.category)} · ${esc(t.priority)}</div>${t.desc?`<div class="meta">${esc(t.desc)}</div>`:''}</div><button class="btn secondary small" onclick="openTask(data.tasks.find(x=>x.id==='${t.id}'))">ویرایش</button><button class="btn danger small" onclick="deleteTask('${t.id}')">×</button></div>`}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function listTasks(arr,el){$(el).innerHTML=arr.length?arr.map(taskHTML).join(''):'<div class="empty">فعلاً کاری ثبت نشده است 🌿</div>'}
+function carryOver(){let count=0;data.tasks.forEach(t=>{if(!t.done&&t.date===isoToday()){t.date=tomorrowISO();count++}});persist();renderAll();alert(count?`${fa(count)} کار به فردا منتقل شد.`:'کار ناتمام امروز برای انتقال وجود ندارد.')}
+function savePlan(){data.plan[tomorrowISO()]={focus:$('tomorrowFocus').value,balance:$('tomorrowBalance').value};persist();$('planSaved').textContent='برنامه فردا ذخیره شد.'}
+function openGoal(){$('gTitle').value='';$('gDesc').value='';$('gEnd').value='';$('gProgress').value=0;$('goalModal').classList.add('show')}
+function saveGoal(){let title=$('gTitle').value.trim();if(!title){alert('عنوان هدف را بنویس.');return}data.goals.push({id:String(Date.now()),title,desc:$('gDesc').value,end:$('gEnd').value,progress:Math.min(100,Math.max(0,+$('gProgress').value||0))});persist();closeModal('goalModal');renderAll()}
+function updateGoal(id,v){let g=data.goals.find(x=>x.id===id);if(g){g.progress=Math.max(0,Math.min(100,+v||0));persist();renderAll()}}
+function deleteGoal(id){if(confirm('هدف حذف شود؟')){data.goals=data.goals.filter(x=>x.id!==id);persist();renderAll()}}
+function openHabit(){$('hTitle').value='';$('habitModal').classList.add('show')}
+function saveHabit(){let title=$('hTitle').value.trim();if(!title){alert('عنوان را وارد کن.');return}data.habits.push({id:String(Date.now()),title,type:$('hType').value,days:{}});persist();closeModal('habitModal');renderAll()}
+function toggleHabit(id,checked){let h=data.habits.find(x=>x.id===id);if(h){h.days=h.days||{};h.days[isoToday()]=checked;persist();renderAll()}}
+function deleteHabit(id){if(confirm('این مورد حذف شود؟')){data.habits=data.habits.filter(x=>x.id!==id);persist();renderAll()}}
+function addDhikr(n){if(data.dhikr.date!==isoToday())data.dhikr={date:isoToday(),count:0};data.dhikr.count=Math.min(100,data.dhikr.count+n);persist();renderAll()}
+function resetDhikr(){if(confirm('شمارنده از صفر شروع شود؟')){data.dhikr={date:isoToday(),count:0};persist();renderAll()}}
+function openNote(){$('nTitle').value='';$('nBody').value='';$('noteModal').classList.add('show')}
+function saveNote(){let title=$('nTitle').value.trim(),body=$('nBody').value.trim();if(!title&&!body){alert('یادداشت خالی است.');return}data.notes.unshift({id:String(Date.now()),title:title||'یادداشت بدون عنوان',body,date:isoToday()});persist();closeModal('noteModal');renderAll()}
+function deleteNote(id){if(confirm('یادداشت حذف شود؟')){data.notes=data.notes.filter(x=>x.id!==id);persist();renderAll()}}
+function backup(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='zendegi-man-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function restore(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!x||!Array.isArray(x.tasks))throw 0;if(confirm('اطلاعات فعلی با نسخه پشتیبان جایگزین شود؟')){data={...data,...x};persist();renderAll();alert('بازیابی انجام شد.')}}catch(err){alert('فایل پشتیبان معتبر نیست.')}e.target.value=''};r.readAsText(f)}
+function clearAll(){if(confirm('همه اطلاعات این برنامه برای همیشه پاک شود؟')){localStorage.removeItem(KEY);data={tasks:[],goals:[],habits:[],notes:[],plan:{},dhikr:{date:isoToday(),count:0}};renderAll()}}
+function renderTasks(){let f=$('taskFilter').value,q=$('taskSearch').value.toLowerCase();let arr=data.tasks.filter(t=>(f==='all'||(f==='today'&&t.date===isoToday())||(f==='tomorrow'&&t.date===tomorrowISO())||(f==='open'&&!t.done)||(f==='done'&&t.done)||(f==='late'&&!t.done&&t.date<isoToday()))&&t.title.toLowerCase().includes(q));arr.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));listTasks(arr,'allTasks')}
+function renderAll(){
+ let today=isoToday(),tom=tomorrowISO();if(data.dhikr.date!==today)data.dhikr={date:today,count:0};
+ $('todayDate').textContent=new Intl.DateTimeFormat('fa-IR',{weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(new Date());
+ $('tomorrowDate').textContent=fmtDate(tom);$('dayLabel').textContent=fmtDate(today);
+ let h=new Date().getHours();$('greeting').textContent=h<11?'صبح بخیر 🌱':h<17?'روزت بخیر 🌱':'عصر و شبت آرام 🌙';
+ let todays=data.tasks.filter(t=>t.date===today),done=todays.filter(t=>t.done).length,left=todays.length-done,late=data.tasks.filter(t=>!t.done&&t.date<today).length,pct=todays.length?Math.round(done/todays.length*100):0;
+ $('statDone').textContent=fa(done);$('statLeft').textContent=fa(left);$('statLate').textContent=fa(late);$('dayProgress').style.width=pct+'%';$('progressText').textContent=fa(pct)+'٪';
+ listTasks(todays.sort((a,b)=>(a.time||'').localeCompare(b.time||'')),'todayTasks');
+ let tomorrow=data.tasks.filter(t=>t.date===tom);listTasks(tomorrow,'tomorrowPreview');listTasks(tomorrow,'tomorrowTasks');$('tomorrowCount').textContent=fa(tomorrow.length)+' مورد';
+ let plan=data.plan[tom]||{};$('tomorrowFocus').value=plan.focus||'';$('tomorrowBalance').value=plan.balance||'';
+ renderTasks();
+ $('goalsList').innerHTML=data.goals.length?data.goals.map(g=>`<div class="goal"><div class="split"><b>${esc(g.title)}</b><button class="btn danger small" onclick="deleteGoal('${g.id}')">حذف</button></div><p class="muted">${esc(g.desc||'')} ${g.end?'· تا '+fmtDate(g.end):''}</p><div class="barline"><span>پیشرفت</span><div class="progress"><span style="width:${g.progress}%"></span></div><b>${fa(g.progress)}٪</b></div><input type="range" min="0" max="100" value="${g.progress}" onchange="updateGoal('${g.id}',this.value)"></div>`).join(''):'<div class="empty">هنوز هدفی ثبت نکرده‌ای.</div>';
+ $('habitsList').innerHTML=data.habits.length?data.habits.map(h=>`<div class="task"><input class="check" type="checkbox" ${h.days?.[today]?'checked':''} onchange="toggleHabit('${h.id}',this.checked)"><div class="task-body"><b>${esc(h.title)}</b><div class="meta">${esc(h.type)} · ثبت امروز</div></div><button class="btn danger small" onclick="deleteHabit('${h.id}')">×</button></div>`).join(''):'<div class="empty">برای شروع، یک عادت یا برنامه معنوی اضافه کن.</div>';
+ $('dhikrCount').textContent=fa(data.dhikr.count)+' / ۱۰۰';$('dhikrBar').style.width=data.dhikr.count+'%';
+ $('notesList').innerHTML=data.notes.length?data.notes.map(n=>`<div class="goal"><div class="split"><b>${esc(n.title)}</b><button class="btn danger small" onclick="deleteNote('${n.id}')">حذف</button></div><div class="meta">${fmtDate(n.date)}</div><p>${esc(n.body)}</p></div>`).join(''):'<div class="empty">یادداشتی وجود ندارد.</div>';
+ let total=data.tasks.length,allDone=data.tasks.filter(t=>t.done).length;$('repDone').textContent=fa(allDone);$('repTotal').textContent=fa(total);$('repGoals').textContent=fa(data.goals.length);
+ let cats=['شخصی','معنوی','تحصیلی','شغلی','رسانه','مهارت‌آموزی','مالی','سلامتی'];$('categoryReport').innerHTML=cats.map(c=>{let a=data.tasks.filter(t=>t.category===c),d=a.filter(t=>t.done).length,p=a.length?Math.round(d/a.length*100):0;return `<div class="barline"><span>${c}</span><div class="progress"><span style="width:${p}%"></span></div><b>${a.length?fa(p)+'٪':'—'}</b></div>`}).join('');
+}
+function tick(){ $('clock').textContent=new Intl.DateTimeFormat('fa-IR',{hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date())}
+tick();setInterval(tick,1000);renderAll();
+</script>
+</body></html>
